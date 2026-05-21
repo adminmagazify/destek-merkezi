@@ -2,7 +2,7 @@
 /*
 Plugin Name: Destek Merkezi
 Description: Kullanıcıların destek talebi açabileceği, adminin yanıtlayabileceği gelişmiş ticket sistemi.
-Version: 1.0
+Version: 2.0
 Author: Magazac
 * GitHub Plugin URI: https://github.com/adminmagazify/destek-merkezi
 
